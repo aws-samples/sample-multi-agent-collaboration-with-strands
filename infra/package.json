@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@aws-cdk/aws-lambda-python-alpha": "^2.200.0-alpha.0",
-    "aws-cdk-lib": "2.200.0",
+    "aws-cdk-lib": "2.260.0",
     "constructs": "^10.0.0"
   }
 }
